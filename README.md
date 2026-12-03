@@ -1,69 +1,91 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Mohammed Nawaal Uddin — developer profile banner" width="100%">
+<img src="assets/profile-banner.svg" width="100%" alt="Mohammed Nawaal Uddin — Engineering Student and Developer"/>
 
-### Mohammed Nawaal Uddin
-**CSE Student · Developer in Progress · Curious Builder**
+<br/>
 
-<p>
-  <a href="https://github.com/nawaal2207">GitHub</a> ·
-  <a href="https://www.linkedin.com/">LinkedIn</a>
-</p>
+### ⚡ Tech Stack & Skills
+
+**Languages · Web · Databases · Tools**
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,c,java,html,css,js,mysql,git,github,vscode&theme=dark" alt="Python, C, Java, HTML, CSS, JavaScript, MySQL, Git, GitHub and VS Code" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/FOCUS-Software%20Development-8b5cf6?style=for-the-badge&labelColor=111827"/>
+<img src="https://img.shields.io/badge/LEARNING-AI%20%26%20Automation-06b6d4?style=for-the-badge&labelColor=111827"/>
+<img src="https://img.shields.io/badge/BASED%20IN-Hyderabad%2C%20India-ec4899?style=for-the-badge&labelColor=111827"/>
 
 </div>
 
 ---
 
-## `whoami`
+<div align="center">
 
-I'm a Computer Science Engineering student at **Mahatma Gandhi Institute of Technology (MGIT)**, interested in software development, problem-solving, AI, and building useful projects.
+## 👨‍💻 About Me
 
-I enjoy learning how things work, experimenting with new technologies, and turning ideas into working applications. I'm using GitHub to document my learning journey and share the projects I build along the way.
+</div>
 
-## `currently_exploring`
+I'm **Mohammed Nawaal Uddin**, a Computer Science Engineering student at **Mahatma Gandhi Institute of Technology (MGIT), Hyderabad**.
 
-- Programming with **Python, C, and Java**
-- **SQL** and database concepts
-- **HTML, CSS, and JavaScript**
-- AI, automation, and practical software projects
-- Git, GitHub, and collaborative development
+- 🎓 CSE student interested in software development and emerging technologies.
+- 💻 Exploring Python, C, Java, SQL, and web development.
+- 🤖 Interested in AI, automation, and practical tech projects.
+- 🌱 Learning by building projects and improving one step at a time.
 
-## `toolbox`
+---
 
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black">
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-</p>
+<div align="center">
 
-## `featured_work`
+## 🧰 Languages & Technologies
 
-> A growing collection of academic work, experiments, and personal projects.
+| Category | Technologies |
+|:--|:--|
+| **Programming** | Python · C · Java |
+| **Web Development** | HTML · CSS · JavaScript |
+| **Database** | SQL · MySQL |
+| **Data & Tools** | Pandas · Git · GitHub · VS Code |
+| **Interests** | AI · Automation · Software Engineering |
+
+</div>
+
+---
+
+<div align="center">
+
+## 🚀 Featured Projects
+
+</div>
 
 - **Student Leave & Permission Management System** — an academic software-engineering project.
-- **Smart Helmet / Rover Concept** — exploring hardware, computer vision, and practical assistive technology.
-- **Programming & DBMS Labs** — small programs and database exercises built while learning.
+- **Smart Helmet / Rover Concept** — exploring hardware, computer vision, and assistive technology.
+- **Programming & DBMS Labs** — practical programs and database exercises.
 
-*I'll keep this section updated as projects become ready to share.*
+*Project links will be added as each repository is published and documented.*
 
-## `github_activity`
+---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nawaal2207&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Nawaal's GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nawaal2207&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+
+## 📊 GitHub Statistics
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=nawaal2207&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=C084FC&text_color=E5E7EB&rank_icon=github" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nawaal2207&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=E5E7EB" alt="Most used languages"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=nawaal2207&hide_border=true&background=0D1117&ring=22D3EE&fire=EC4899&currStreakLabel=C084FC&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub contribution streak"/>
+
 </div>
 
 ---
 
 <div align="center">
 
-**"Stay curious. Build consistently. Learn by doing."**
+### 🌌 Always learning. Always building.
 
-<sub>Thanks for stopping by ✨</sub>
+*“Turning curiosity into code, and ideas into projects.”*
 
 </div>
